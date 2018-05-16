@@ -1,6 +1,6 @@
 ## ESP8266
 
-The RIOT-OS port for ESP8266 has been almost finished. There is a pull request for merge in the RIOT-OS master. 
+The RIOT-OS port for ESP8266 has been almost finished. There is a pull request for merge to the RIOT-OS master. 
 
 Details of current status about the port you will find in [[ESP8266 port]].
 
