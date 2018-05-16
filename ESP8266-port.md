@@ -1,4 +1,3 @@
-## ESP8266 port
 ### Status as requested for a merge in Pull Request [#8921](https://github.com/RIOT-OS/RIOT/pull/8921) (2018-04-11)
 - context saving and restoring (implementing the core's ```thread``` inteface) is implemented and tested
 - interrupt handling (the core's ```irq``` interface) is implemented and tested
