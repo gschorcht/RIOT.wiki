@@ -4,10 +4,10 @@
 - GPIO module ```periph_gpio``` is implemented and tested
 - Hardware random number generator ```periph_hwrng``` implemented and tested
 - CPU id module ```periph_cpuid``` implemented and tested
+- timer module ```perihph_timer``` implemented and tested
 ### Current work
-- implement timer module ```perihph_timer```
-### Next step
 - implement UART ```periph_uart```
+### Next step
 - implement SPI ```periph_spi```
 - implement ADC ```periph_adc```
 - implement I2C ```periph_i2c```
