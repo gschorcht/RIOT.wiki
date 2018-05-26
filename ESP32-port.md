@@ -6,9 +6,13 @@
 - CPU id module ```periph_cpuid``` implemented and tested
 - timer module ```perihph_timer``` implemented and tested
 - UART module ```periph_uart``` implemented and tested
+- shell is and a lot of shell-based test applications are working
+
 ### Current work
 - implement SPI ```periph_spi```
+
 ### Next step
-- implement ADC ```periph_adc```
 - implement I2C ```periph_i2c```
 - implement PWM ```periph_pwm```
+- implement ADC ```periph_adc```
+- implement DAC ```periph_dac```
