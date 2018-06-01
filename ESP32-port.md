@@ -1,4 +1,4 @@
-### Current status (2018-05-28)
+### Current status (2018-06-01)
 - context saving and restoring (implementing the core's ```thread``` inteface) is implemented and tested
 - interrupt handling (the core's ```irq``` interface) is implemented and tested
 - GPIO module ```periph_gpio``` is implemented and tested
