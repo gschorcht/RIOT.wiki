@@ -10,14 +10,14 @@
 - shell and a lot of shell-based test applications are working
 - I2C module ```periph_i2c``` implemented and tested
 - PWM module ```periph_pwm``` implemented and tested
+- ADC module ```periph_adc``` implemented and tested
+- DAC module ```periph_dac``` implemented and tested
 
 ### Current work
-- implement ADC ```periph_adc```
-
-### Next steps
 - complete power management functions
 - complete startup procedure
+
+### Next steps
 - improve clock selection
-- implement DAC ```periph_dac```
 - implement some WiFi/Bluetooth based networking (if it is possible without ESP-IDF SDK at all)
 - implement deep sleep mechanisms
