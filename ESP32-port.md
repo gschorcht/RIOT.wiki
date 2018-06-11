@@ -1,4 +1,4 @@
-### Current status (2018-06-06)
+### Current status (2018-06-10)
 - context saving and restoring (implementing the core's ```thread``` inteface) is implemented and tested
 - interrupt handling (the core's ```irq``` interface) is implemented and tested
 - GPIO module ```periph_gpio``` is implemented and tested
@@ -12,6 +12,7 @@
 - PWM module ```periph_pwm``` implemented and tested
 - ADC module ```periph_adc``` implemented and tested
 - DAC module ```periph_dac``` implemented and tested
+- MTD device implemented for flash that can be used with SPIFFS and VFS
 
 ### Current work
 - complete power management functions
