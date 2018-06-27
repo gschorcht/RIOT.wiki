@@ -17,7 +17,9 @@
 - networking works and tested with IEEE 802.15.4 transceiver modules (MRF24J40), ```examples/gnrc_networking``` is working
 
 ### Current work
+- implement module ```periph_rtc```
+- implement some WiFi/Bluetooth based networking (if it is possible without ESP-IDF SDK at all)
 
 ### Next steps
-- implement some WiFi/Bluetooth based networking (if it is possible without ESP-IDF SDK at all)
 - implement deep sleep mechanisms
+- implement ```netdev``` for built-in ethernet interface
