@@ -14,6 +14,7 @@
 - DAC module ```periph_dac``` implemented and tested
 - MTD device implemented for flash that can be used with SPIFFS and VFS
 - SPI RAM implemented and tested
+- networking works and tested with IEEE 802.15.4 transceiver modules (MRF24J40), ```examples/gnrc_networking``` is working
 
 ### Current work
 
