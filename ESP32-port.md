@@ -1,4 +1,4 @@
-### Current status (2018-06-10)
+### Current status (2018-06-27)
 - context saving and restoring (implementing the core's ```thread``` inteface) is implemented and tested
 - interrupt handling (the core's ```irq``` interface) is implemented and tested
 - GPIO module ```periph_gpio``` is implemented and tested
@@ -13,12 +13,10 @@
 - ADC module ```periph_adc``` implemented and tested
 - DAC module ```periph_dac``` implemented and tested
 - MTD device implemented for flash that can be used with SPIFFS and VFS
+- SPI RAM implemented and tested
 
 ### Current work
-- complete power management functions
-- complete startup procedure
 
 ### Next steps
-- improve clock selection
 - implement some WiFi/Bluetooth based networking (if it is possible without ESP-IDF SDK at all)
 - implement deep sleep mechanisms
