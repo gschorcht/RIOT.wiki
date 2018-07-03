@@ -1,4 +1,4 @@
-### Current status (2018-06-27)
+### Current status (2018-07-03)
 - context saving and restoring (implementing the core's ```thread``` inteface) is implemented and tested
 - interrupt handling (the core's ```irq``` interface) is implemented and tested
 - GPIO module ```periph_gpio``` is implemented and tested
@@ -12,12 +12,12 @@
 - PWM module ```periph_pwm``` implemented and tested
 - ADC module ```periph_adc``` implemented and tested
 - DAC module ```periph_dac``` implemented and tested
+- RTC module ```periph_rtc``` implemented and tested
 - MTD device implemented for flash that can be used with SPIFFS and VFS
 - SPI RAM implemented and tested
 - networking works and tested with IEEE 802.15.4 transceiver modules (MRF24J40), ```examples/gnrc_networking``` is working
 
 ### Current work
-- implement module ```periph_rtc```
 - implement some WiFi/Bluetooth based networking (if it is possible without ESP-IDF SDK at all)
 
 ### Next steps
