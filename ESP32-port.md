@@ -15,8 +15,8 @@
 - RTC module ```periph_rtc``` implemented and tested
 - MTD device implemented for flash that can be used with SPIFFS and VFS
 - SPI RAM implemented and tested
-- networking works using IEEE 802.15.4 transceiver modules (MRF24J40), ```examples/gnrc_networking``` is working
-- built-in WiFi works using AP less ESPNOW networking (compatible to ESP8266)
+- networking using IEEE 802.15.4 transceiver modules (MRF24J40) implemented, ```examples/gnrc_networking``` is working
+- networking using built-in WiFi module and AP less ESPNOW implemented and tested (compatible to ESP8266)
 
 ### Current work
 - Bluetooth based networking
