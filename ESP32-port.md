@@ -17,11 +17,11 @@
 - SPI RAM implemented and tested
 - networking using IEEE 802.15.4 transceiver modules (MRF24J40) implemented, ```examples/gnrc_networking``` is working
 - networking using built-in WiFi module and AP less ESPNOW implemented and tested (compatible to ESP8266)
+- built-in Ethernet interface ```emac``` as ```netdev``` implemented and tested
 
 ### Current work
-- Bluetooth based networking
+- extend built-in WiFi based networking using an AP
 
 ### Next steps
 - implement deep sleep mechanisms
-- extend built-in WiFi based networking using an AP
-- implement ```netdev``` for built-in ethernet interface
+- Bluetooth based networking (don't know whether it is really possible without ESP-IDF)
