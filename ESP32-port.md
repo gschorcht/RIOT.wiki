@@ -23,5 +23,6 @@
 - extend built-in WiFi based networking using an AP
 
 ### Next steps
+- try to use WiFi based ESP-MESH stack
 - implement deep sleep mechanisms
 - Bluetooth based networking (don't know whether it is really possible without ESP-IDF)
