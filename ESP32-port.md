@@ -1,4 +1,4 @@
-### Current status (2018-07-23)
+### Current status (2018-07-26)
 - context saving and restoring (implementing the core's ```thread``` inteface) is implemented and tested
 - interrupt handling (the core's ```irq``` interface) is implemented and tested
 - GPIO module ```periph_gpio``` is implemented and tested
@@ -20,7 +20,7 @@
 - built-in Ethernet interface ```emac``` as ```netdev``` implemented and tested
 
 ### Current work
-- extend built-in WiFi based networking using an AP
+- extend built-in WiFi based networking using an AP (works already, but a bit instable)
 
 ### Next steps
 - try to use WiFi based ESP-MESH stack
