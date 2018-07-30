@@ -12,4 +12,4 @@ The RIOT-OS port for ESP32 is in an very early stage. Only some rudimentary func
 
 For information about the current status of the port, see [[ESP32 port]].
 
-If you would like to try, just clone the repository and checkout branch esp32. Detailed instructions on installation and usage can be found in cpu/esp32/README.md.
+If you would like to try, just clone the repository and checkout branch ```esp32```. Detailed instructions on installation and usage can be found in ```cpu/esp32/README.md```.
