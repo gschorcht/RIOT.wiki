@@ -19,7 +19,7 @@
 - networking works and tested with IEEE 802.15.4 transceiver modules (MRF24J40), ```examples/gnrc_networking``` is working
 
 ### Current status (2018-09-11)
-- netdev implementation for WiFi based networking using ESP-NOW has been finished (pull request #9917)
+- netdev implementation for WiFi based networking using ESP-NOW has been finished (pull request [#9917](https://github.com/RIOT-OS/RIOT/pull/9917))
 
 ### Next steps
 - implement ```periph_rtc``` (makes propably no sense since ESP8266 RTC isn't a real RTC)
