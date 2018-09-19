@@ -1,4 +1,4 @@
-### Status as requested for merge into RIOT-OS master [#9426](https://github.com/RIOT-OS/RIOT/pull/9426) (2018-07-26)
+### Status as requested for merge into RIOT-OS master [#9426](https://github.com/RIOT-OS/RIOT/pull/9426) (2018-09-19)
 - context saving and restoring (implementing the core's ```thread``` inteface) is implemented and tested
 - interrupt handling (the core's ```irq``` interface) is implemented and tested
 - GPIO module ```periph_gpio``` is implemented and tested
@@ -16,12 +16,12 @@
 - MTD device implemented for flash that can be used with SPIFFS and VFS
 - SPI RAM implemented and tested
 - networking using IEEE 802.15.4 transceiver modules (MRF24J40) implemented, ```examples/gnrc_networking``` is working
-- networking using built-in WiFi module and AP less ESPNOW implemented and tested (compatible to ESP8266)
-- built-in Ethernet interface ```emac``` as ```netdev``` implemented and tested
+- networking using built-in WiFi module and AP less ESP-NOW ```esp_now``` implemented and tested (compatible to ESP8266)
+- built-in Ethernet interface (EMAC) ```esp_eth``` implemented as ```netdev``` and tested
+- CAN device driver ```esp_can``` implemented and tested
 
 ### Current work
-- CAN driver
-- extend built-in WiFi based networking using an AP (works already, but a bit instable)
+- extend built-in WiFi based networking using an AP (works already, but is still instable)
 
 ### Next steps
 - try to use WiFi based ESP-MESH stack
