@@ -1,4 +1,4 @@
-### Status as requested for a merge in Pull Request [#8921](https://github.com/RIOT-OS/RIOT/pull/8921) (2018-04-11)
+### Status as merged into RIOT-OS master [#8921](https://github.com/RIOT-OS/RIOT/pull/8921) (2018-04-11)
 - context saving and restoring (implementing the core's ```thread``` inteface) is implemented and tested
 - interrupt handling (the core's ```irq``` interface) is implemented and tested
 - GPIO module ```periph_gpio``` is implemented and tested
@@ -17,8 +17,10 @@
 - memory management improvements done
 - task handling improvements done
 - networking works and tested with IEEE 802.15.4 transceiver modules (MRF24J40), ```examples/gnrc_networking``` is working
-### Current status (2018-05-03)
-- netdev implementation for WiFi based nemesh networking 
+
+### Current status (2018-09-11)
+- netdev implementation for WiFi based networking using ESP-NOW has been finished (pull request #9917)
+
 ### Next steps
 - implement ```periph_rtc``` (makes propably no sense since ESP8266 RTC isn't a real RTC)
 - implement deep sleep mechanisms
