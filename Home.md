@@ -8,6 +8,6 @@ If you would like to try, just clone the [repository](https://github.com/RIOT-OS
 
 ## ESP32
 
-The RIOT-OS port for ESP32 has been almost finished. There is a pull request for merge to the RIOT-OS master. For information about the current status of the port, see [[ESP32 port]].
+The RIOT-OS port for ESP32 has been finished and is merged into the [RIOT master](https://github.com/RIOT-OS/RIOT.git).
 
 If you would like to try, just clone the [repository](https://github.com/RIOT-OS/RIOT.git). Detailed instructions on installation and usage can be found in ```cpu/esp32/README.md```. 
